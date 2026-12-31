@@ -1,4 +1,33 @@
-﻿往左走两步  /  Two Steps to the Left
+﻿往左走两步   /   Two Steps to the Left
+中文 · English    |    中英对照 · Parallel text
+
+点击右上角的 English 或中文按钮切换界面、对白、选项和调查谜题。按 B 或进入“设置与说明”开启中英对照，同时阅读两种语言的对白、选项和对话记录。主语言排在上面。游戏会记住你的设置。
+“回忆相册”中的短片使用普通话旁白。选择 English 或中英对照时会显示英文字幕。
+桌面程序没有商业代码签名。如果 Windows 的应用控制限制它启动，直接用 Edge 或 Chrome 打开离线 HTML 即可，不用更改安全设置。
+
+English quick start
+Two prints of the same family photograph. The sparrow at the window has not moved a feather. The woman in the chair has changed.
+
+Open the Windows game or the offline HTML file in Edge or Chrome. Both include the entire game. The executable is unsigned. If Windows application control blocks the program, use the HTML edition. No installation or network connection is needed.
+
+Select English at the top right. Click 中文 to return to Chinese. Switch languages at any point in the story, including during puzzles. For both languages at once, press B or choose Settings & Help and turn on Parallel text. The main language appears first in dialogue, choices and history. Language settings are remembered on this device.
+
+Click, Space or Enter to reveal a line or advance. Use number keys for choices. Investigate with the mouse.
+Left arrow    Back
+A             Auto mode
+H             Hide or show dialogue
+B             Parallel text on or off
+S / L         Save or load
+Esc           Menu or close a panel
+F11           Full screen
+
+Seven chapters, five investigations and three endings. Allow about 30 minutes for a first playthrough. Each ending includes the full solution. Use Choose again to revisit the final choice. The Memory Album includes a 64-second trailer with Mandarin narration and English subtitles in English or parallel mode.
+
+Five manual save slots and one autosave. Each edition keeps its own progress. Keep the same browser and file location for the HTML edition. Loading during a puzzle can return you to the start of that investigation.
+
+This is a fictional mystery inspired by family memories. It includes pain after surgery, body image concerns and illness in the family. The images, score and trailer narration were created with AI assistance.
+
+往左走两步  /  Two Steps to the Left
 单人推理视觉小说   ·   7 章   ·   5 处调查   ·   3 个结局
 
 两张合影里，窗外的麻雀连翅膀都没动一下，椅子上的人却换了。
@@ -35,4 +64,5 @@ F11                      切换全屏
 寻访场景  /  四格背景原画，母亲独自登上珠海黄杨山、铺着旧照的书桌、上海山阴路、宁波下严村，精准的建筑线条。
 回忆场景  /  四格背景原画，旧上海雨巷的红伞、贵州山路上的客车、白银深夜的女性绘图员、日光中的西安来信。
 人物立绘  /  透明底，成年女性三人分列，短发米色衬衫的主人公、红针织衫的母亲、扎马尾戴琥珀色眼镜的表妹，统一的手绘光影。
+
 
